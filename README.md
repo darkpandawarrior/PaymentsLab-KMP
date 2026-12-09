@@ -100,3 +100,7 @@ This repo has **211 `@Test` methods in 33 files** (`grep -rho '@Test' --include=
 - Not done yet: Braintree, real RBI network tokens in the vault, real e-mandate execution, Play Billing (needs a Play Console listing), and a larger set of real logos (most gateways show a generated monogram).
 
 There is a [case study](https://cv-siddharth.vercel.app/project/paymentslab-kmp). The libraries underneath are [kmp-toolkit](https://github.com/darkpandawarrior/kmp-toolkit) and [kmp-build-logic](https://github.com/darkpandawarrior/kmp-build-logic).
+
+## Licence
+
+Apache-2.0, see [LICENSE](LICENSE). The gateway SDKs it wraps are proprietary and keep their own terms.

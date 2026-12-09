@@ -10,4 +10,4 @@ Platforms: Android is the primary target and what you are looking at in this lis
 
 Honest caveats: this is a portfolio and demonstration project, not a production payments app, and it is not on the Play Store as a live transactional product. The gateway SDKs are proprietary and talk to proprietary payment networks, which is exactly what the anti-feature tags flag. Some deployment targets in the CI pipeline (additional app stores, code signing for iOS) are wired but not yet fully configured; what ships in this build is the Android release APK, built reproducibly from source with F-Droid's own build process.
 
-Source is fully available and the project is GPL-3.0-or-later. The gateway SDK dependencies are the only non-free part; everything Siddharth Pandalai wrote is open.
+Source is fully available and the project is Apache-2.0. The gateway SDK dependencies are the only non-free part; everything Siddharth Pandalai wrote is open.

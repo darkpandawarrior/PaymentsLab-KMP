@@ -77,7 +77,7 @@ Platforms: Android is the primary target and what you are looking at in this lis
 
 Honest caveats: this is a portfolio and demonstration project, not a production payments app, and it is not on the Play Store as a live transactional product. The gateway SDKs are proprietary and talk to proprietary payment networks.
 
-Source is fully available and the project is GPL-3.0-or-later, at https://github.com/darkpandawarrior/PaymentsLab-KMP. The gateway SDK dependencies are the only non-free part; everything Siddharth Pandalai wrote is open.
+Source is fully available and the project is Apache-2.0, at https://github.com/darkpandawarrior/PaymentsLab-KMP. The gateway SDK dependencies are the only non-free part; everything Siddharth Pandalai wrote is open.
 ```
 
 ## What I could not confirm (verify in the console before relying on it)
