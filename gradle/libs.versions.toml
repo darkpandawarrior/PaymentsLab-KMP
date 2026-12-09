@@ -1,12 +1,12 @@
 [versions]
-agp = "9.6.0-alpha03"
-kotlin = "2.5.0-Beta2"
+agp = "9.6.0-alpha08"
+kotlin = "2.5.0"
 ksp = "2.3.12"
 # Every org.jetbrains.compose.* artifact MUST carry this exact string (version.ref =
 # "compose-multiplatform"), not a hand-typed copy. A lower pin loses to the plugin on Gradle's
 # highest-wins and silently goes inert; that drift is what broke :app:dependencyGuard elsewhere
 # in this family. EXCEPTION: material-icons-extended is not on this train (frozen at 1.7.3).
-compose-multiplatform = "1.13.0-beta02"
+compose-multiplatform = "1.13.0"
 materialIconsExtended = "1.7.3"
 compose-bom = "2026.09.00"
 
