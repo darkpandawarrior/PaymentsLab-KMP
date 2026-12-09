@@ -5,10 +5,10 @@
 A Kotlin Multiplatform app that runs payment flows through one `PaymentGateway` interface, with 70 gateways behind it and a small Ktor backend that does the parts a client cannot be trusted with. Each payment is drawn as a live timeline (order created, SDK launched, client result, server verification, settled) with the redacted payload at every step.
 
 <!-- AUTOGEN:versions -->
-![Kotlin](https://img.shields.io/badge/Kotlin-2.5.0--Beta2-7F52FF?logo=kotlin&logoColor=white)
-![Compose Multiplatform](https://img.shields.io/badge/Compose%20MP-1.13.0--beta02-4285F4?logo=jetpackcompose&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.5.0-7F52FF?logo=kotlin&logoColor=white)
+![Compose Multiplatform](https://img.shields.io/badge/Compose%20MP-1.13.0-4285F4?logo=jetpackcompose&logoColor=white)
 ![Platforms](https://img.shields.io/badge/platforms-Android%20%7C%20iOS%20%7C%20Web-3DDC84)
-![Ktor](https://img.shields.io/badge/Ktor-3.6.0-087CFA?logo=ktor&logoColor=white)
+![Ktor](https://img.shields.io/badge/Ktor-3.6.2-087CFA?logo=ktor&logoColor=white)
 <!-- /AUTOGEN:versions -->
 <!-- AUTOGEN:badge -->
 ![Modules](https://img.shields.io/badge/modules-48-success)

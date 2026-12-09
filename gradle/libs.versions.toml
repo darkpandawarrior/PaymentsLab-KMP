@@ -1,61 +1,61 @@
 [versions]
-agp = "9.6.0-alpha03"
-kotlin = "2.5.0-Beta2"
-ksp = "2.3.12"
+agp = "9.6.0-alpha08"
+kotlin = "2.5.0"
+ksp = "2.3.15"
 # Every org.jetbrains.compose.* artifact MUST carry this exact string (version.ref =
 # "compose-multiplatform"), not a hand-typed copy. A lower pin loses to the plugin on Gradle's
 # highest-wins and silently goes inert; that drift is what broke :app:dependencyGuard elsewhere
 # in this family. EXCEPTION: material-icons-extended is not on this train (frozen at 1.7.3).
-compose-multiplatform = "1.13.0-beta02"
+compose-multiplatform = "1.13.0"
 materialIconsExtended = "1.7.3"
-compose-bom = "2026.09.00"
+compose-bom = "2026.12.00"
 
 kotlinx-coroutines = "1.11.0"
-kotlinx-serialization = "1.12.0-RC"
+kotlinx-serialization = "1.13.0"
 kotlinx-datetime = "0.8.0"
 kotlinx-collections-immutable = "0.5.2"
 
-koin = "4.2.2"
+koin = "4.3.0-Beta1"
 room = "2.8.5"
-sqlite-bundled = "2.8.0-alpha03"
+sqlite-bundled = "2.8.0-alpha04"
 datastore = "1.3.0"
 multiplatform-settings = "1.3.0"
 napier = "2.7.1"
 security-crypto = "1.1.0"
 
-core-ktx = "1.19.1"
+core-ktx = "1.20.0-rc01"
 activity-compose = "1.14.0-alpha03"
-lifecycle = "2.12.0-alpha05"
+lifecycle = "2.12.0-alpha07"
 workmanager = "2.12.0"
 kmpworkmanager = "3.5.0"
-jbNavigationCompose = "2.10.0-rc01"
-coil3 = "3.6.3"
+jbNavigationCompose = "2.10.0"
+coil3 = "3.7.0"
 compose-webview-multiplatform = "2.0.3"
 
 # Networking (KMP client + JVM server)
-ktor = "3.6.0"
-logback = "1.6.3"
+ktor = "3.6.2"
+logback = "1.6.8"
 
 # Payment provider SDKs (Android-only, live in provider:* androidMain)
 razorpay = "1.6.41"
 # checkout's POM declares core/standard-core as LATEST, so pin them for reproducible builds
-razorpay-core = "1.0.22"
-razorpay-standard-core = "1.7.19"
-cashfree = "2.6.0"
-stripe = "23.19.0"
+razorpay-core = "1.0.23"
+razorpay-standard-core = "1.7.23"
+cashfree = "2.7.1"
+stripe = "24.1.0"
 play-services-wallet = "20.0.0"
 
 # Testing
 junit = "4.13.2"
-mockk = "1.14.11"
+mockk = "1.14.13"
 turbine = "1.2.1"
-robolectric = "4.17"
-roborazzi = "1.74.0"
+robolectric = "4.19-beta-1"
+roborazzi = "1.81.0"
 
 # Code quality + build health
-detekt = "2.0.0-alpha.6"
-kover = "0.9.9"
-ktlint-plugin = "14.2.0"
+detekt = "2.0.0-alpha.7"
+kover = "0.9.11"
+ktlint-plugin = "15.0.0"
 dependency-guard = "0.5.0"
 
 [libraries]
