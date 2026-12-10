@@ -7,7 +7,7 @@ kotlin {
     android {
         namespace = "com.paymentslab.core.network"
         compileSdk {
-            version = release(37) { minorApiLevel = 1 }
+            version = release(37) { minorApiLevel = 2 }
         }
         minSdk = 24
         withHostTest {}

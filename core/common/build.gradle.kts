@@ -16,7 +16,7 @@ kotlin {
     android {
         namespace = "com.paymentslab.core.common"
         compileSdk {
-            version = release(37) { minorApiLevel = 1 }
+            version = release(37) { minorApiLevel = 2 }
         }
         minSdk = 24
     }
