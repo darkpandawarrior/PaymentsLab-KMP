@@ -24,6 +24,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
+import com.siddharth.kmp.designsystem.LocalReducedMotion
+import com.siddharth.kmp.designsystem.StatusColors
 
 /** The four hops every payment makes — the teaching diagram's fixed spine. */
 enum class FlowHop { APP, GATEWAY, BACKEND, WEBHOOK }

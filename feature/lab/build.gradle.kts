@@ -25,11 +25,13 @@ kotlin {
             implementation(project(":core:common"))
             implementation(libs.kotlinx.collections.immutable)
             implementation("com.siddharth.kmp:mvi-core:1.0.0")
-            // AiSettingsViewModel wraps the toolkit's AiSettingsState (from :designsystem, already
-            // pulled in via :core:designsystem's `api`) around ModelManager/OnDeviceLlm (:ai) and
+            // AiSettingsViewModel wraps the toolkit's AiSettingsState (from :designsystem-ai, declared
+            // below) around ModelManager/OnDeviceLlm (:ai) and
             // SecureKeyStore/ProviderId (:llm-chat).
             implementation("com.siddharth.kmp:ai:1.0.0")
             implementation("com.siddharth.kmp:llm-chat:1.0.0")
+            // AiSettingsState moved out of :designsystem into :designsystem-ai (kmp-toolkit #93).
+            implementation("com.siddharth.kmp:designsystem-ai:1.0.0")
             // ErrorExplainer reads AiResult/AiFailure directly (streamRicher's AiChunk.Failed reason) —
             // :ai and :llm-chat only depend on :result as `implementation`, so it isn't visible
             // transitively; every direct consumer of AiFailure/AiResult declares its own dependency
