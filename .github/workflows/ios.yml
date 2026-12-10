@@ -18,6 +18,7 @@ jobs:
     name: Compile & link PaymentsLabShared.framework
     # Pinned, not macos-latest: the Xcode/Kotlin-Native pairing is the thing under test here, so it
     # must not move under us the day GitHub reassigns the `latest` alias.
+    # runner-pin: the Xcode/Kotlin-Native pairing is the thing under test (see above)
     runs-on: macos-15
 
     env:

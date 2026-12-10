@@ -11,6 +11,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  ci-guards:
+    uses: darkpandawarrior/kmp-build-logic/.github/workflows/ci-guards.yml@main
+
   build:
     name: Build, test & lint
     runs-on: ubuntu-latest
@@ -79,6 +82,8 @@ jobs:
 
       # fastGate = ktlint + detekt (all modules, incl. KMP commonMain) + backend + core/feature/
       # provider unit tests. No emulator required.
+      # verifies-baselines: fastGate runs the Roborazzi verify on this runner OS; baselines are recorded
+      # on the same OS by screenshots.yml (see kmp-build-logic docs/ci-baselines.md).
       - name: Verification gate (lint + tests)
         run: ./gradlew fastGate
       # The artifact quota can block the Roborazzi report upload, so on failure print the
