@@ -193,6 +193,8 @@ com.fasterxml.jackson.core:jackson-annotations:2.9.0
 com.fasterxml.jackson.core:jackson-core:2.11.0
 com.fasterxml.jackson.core:jackson-databind:2.9.2
 com.fasterxml.jackson.datatype:jackson-datatype-joda:2.9.2
+com.github.ajalt.colormath:colormath-jvm:3.6.1
+com.github.ajalt.colormath:colormath:3.6.1
 com.github.tony19:logback-android:1.3.0-3
 com.google.accompanist:accompanist-systemuicontroller:0.36.0
 com.google.android.datatransport:transport-api:2.2.1
@@ -233,6 +235,10 @@ com.google.mlkit:genai-schema:1.0.0-alpha2
 com.google.pay.button:compose-pay-button:1.2.0
 com.google.protobuf:protobuf-javalite:4.26.1
 com.jakewharton:disklrucache:2.0.2
+com.materialkolor:material-color-utilities-android:5.0.1
+com.materialkolor:material-color-utilities:5.0.1
+com.materialkolor:material-kolor-android:5.0.1
+com.materialkolor:material-kolor:5.0.1
 com.nimbusds:nimbus-jose-jwt:10.6
 com.razorpay:checkout:1.6.41
 com.razorpay:core:1.0.23
@@ -266,8 +272,8 @@ com.stripe:stripe-3ds2-android:24.1.0
 com.stripe:stripe-core:24.1.0
 com.stripe:stripe-ui-core:24.1.0
 commons-io:commons-io:2.7
-dev.drewhamilton.poko:poko-annotations-jvm:0.22.1
-dev.drewhamilton.poko:poko-annotations:0.22.1
+dev.drewhamilton.poko:poko-annotations-jvm:0.23.1
+dev.drewhamilton.poko:poko-annotations:0.23.1
 dev.zacsweers.metro:runtime-jvm:1.1.1
 dev.zacsweers.metro:runtime:1.1.1
 io.github.aakira:napier-android-debug:2.7.1
