@@ -282,3 +282,14 @@ dependencies {
     testImplementation(libs.kotlinx.collections.immutable)
     debugImplementation(libs.compose.ui.test.manifest)
 }
+
+// The Roborazzi baselines (docs/screenshots, one level above this module) are what the screenshot tests compare
+// against, so they are an input of every unit-test task. Without this, replacing a baseline left the test
+// UP-TO-DATE (or FROM-CACHE) and `verifyRoborazziDebug` passed without opening one image. Measured 2026-12-11.
+tasks.withType<Test>().configureEach {
+    inputs
+        .files(fileTree(rootProject.layout.projectDirectory.dir("docs/screenshots")) { include("**/*.png") })
+        .withPropertyName("roborazziBaselines")
+        .withPathSensitivity(PathSensitivity.RELATIVE)
+        .optional()
+}
