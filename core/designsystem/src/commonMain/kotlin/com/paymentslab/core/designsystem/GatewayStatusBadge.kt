@@ -2,6 +2,8 @@ package com.paymentslab.core.designsystem
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import com.siddharth.kmp.designsystem.StatusPill
+import com.siddharth.kmp.designsystem.StatusTone
 
 /** UI-level gateway availability, mapped to a coloured pill by [GatewayStatusBadge]. */
 enum class GatewayStatusUi {

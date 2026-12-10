@@ -18,6 +18,7 @@ import androidx.compose.ui.unit.dp
 import com.siddharth.kmp.common.easeInQuart
 import com.siddharth.kmp.common.easeOutBack
 import com.siddharth.kmp.common.lerp
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 
 /**
  * A brief shield icon draw-in-and-settle, played once on mount. Visual reassurance that a

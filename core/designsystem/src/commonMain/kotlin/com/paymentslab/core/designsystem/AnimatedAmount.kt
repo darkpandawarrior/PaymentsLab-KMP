@@ -10,6 +10,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 
 /**
  * Counts up from zero to [amountMinor] on first composition (and again if the amount changes) — the

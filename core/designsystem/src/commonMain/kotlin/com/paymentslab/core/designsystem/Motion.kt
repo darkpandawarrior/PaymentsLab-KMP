@@ -7,20 +7,13 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.ContentDrawScope
-
-/**
- * Accessibility "reduce motion" — every Motion Kit component checks this before animating. A host
- * app wires it to the platform's reduce-motion setting (e.g. `Settings.Global.ANIMATOR_DURATION_SCALE`
- * on Android); off (full motion) by default so previews/tests see the intended design.
- */
-val LocalReducedMotion = staticCompositionLocalOf { false }
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 
 /**
  * A moving highlight sweep — signals "real integration code, simulated live" on a [GatewayStatusBadge]

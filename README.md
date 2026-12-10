@@ -11,11 +11,11 @@ A Kotlin Multiplatform app that runs payment flows through one `PaymentGateway` 
 ![Ktor](https://img.shields.io/badge/Ktor-3.6.2-087CFA?logo=ktor&logoColor=white)
 <!-- /AUTOGEN:versions -->
 <!-- AUTOGEN:badge -->
-![Modules](https://img.shields.io/badge/modules-48-success)
+![Modules](https://img.shields.io/badge/modules-50-success)
 <!-- /AUTOGEN:badge -->
 
 <!-- AUTOGEN:stats -->
-> **At a glance**, **48-module** KMP architecture: **17 local** (9 core · 4 feature · 4 app/iOS/backend) + **31 composed** via `includeBuild(external/kmp-toolkit)` (12 shared core · 19 payment-provider gateways), **28** deterministic Roborazzi screenshots. *Numbers auto-generated from `settings.gradle.kts` by `scripts/gen-readme.sh`.*
+> **At a glance**, **50-module** KMP architecture: **17 local** (9 core · 4 feature · 4 app/iOS/backend) + **33 composed** via `includeBuild(external/kmp-toolkit)` (14 shared core · 19 payment-provider gateways), **28** deterministic Roborazzi screenshots. *Numbers auto-generated from `settings.gradle.kts` by `scripts/gen-readme.sh`.*
 <!-- /AUTOGEN:stats -->
 
 ## Why it exists

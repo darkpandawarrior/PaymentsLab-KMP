@@ -23,6 +23,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.unit.dp
+import com.siddharth.kmp.designsystem.LocalReducedMotion
+import com.siddharth.kmp.designsystem.StatusColors
 
 /** A settled-success check mark: scales in from nothing, the terminal beat of the payment timeline. */
 @Composable

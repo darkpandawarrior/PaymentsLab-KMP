@@ -16,6 +16,8 @@ import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.siddharth.kmp.designsystem.LocalReducedMotion
+import com.siddharth.kmp.designsystem.StatusTone
 
 /** Which glyph a [TerminalMark] draws. */
 enum class TerminalMarkKind(

@@ -35,7 +35,6 @@ import com.paymentslab.core.designsystem.GatewayBrandAsset
 import com.paymentslab.core.designsystem.GatewayBranding
 import com.paymentslab.core.designsystem.GatewayStatusBadge
 import com.paymentslab.core.designsystem.GatewayStatusUi
-import com.paymentslab.core.designsystem.LocalReducedMotion
 import com.paymentslab.core.designsystem.PaymentFlowDiagram
 import com.paymentslab.core.designsystem.PaymentsLabTheme
 import com.paymentslab.core.designsystem.PrimaryButton
@@ -60,6 +59,7 @@ import com.paymentslab.feature.lab.LabHomeUiState
 import com.paymentslab.feature.lab.ProviderLabScreen
 import com.paymentslab.feature.lab.ProviderLabUiState
 import com.paymentslab.feature.lab.ProviderRow
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.kmp.designsystem.PayloadCard
 import com.siddharth.kmp.designsystem.RedactionReveal
 import com.siddharth.kmp.designsystem.StepState

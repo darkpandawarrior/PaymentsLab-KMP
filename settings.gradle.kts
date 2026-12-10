@@ -83,6 +83,8 @@ includeBuild("external/kmp-toolkit") {
         substitute(module("com.siddharth.kmp:security")).using(project(":security"))
         substitute(module("com.siddharth.kmp:network")).using(project(":network"))
         substitute(module("com.siddharth.kmp:designsystem")).using(project(":designsystem"))
+        substitute(module("com.siddharth.kmp:designsystem-ai")).using(project(":designsystem-ai"))
+        substitute(module("com.siddharth.kmp:designsystem-payments")).using(project(":designsystem-payments"))
         substitute(module("com.siddharth.kmp:result")).using(project(":result"))
         substitute(module("com.siddharth.kmp:ai")).using(project(":ai"))
         substitute(module("com.siddharth.kmp:ai-testing")).using(project(":ai-testing"))
