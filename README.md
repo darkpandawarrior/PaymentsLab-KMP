@@ -99,7 +99,7 @@ This repo has **211 `@Test` methods in 33 files** (`grep -rho '@Test' --include=
 - iOS and the web preview show the deterministic explainer line only.
 - Not done yet: Braintree, real RBI network tokens in the vault, real e-mandate execution, Play Billing (needs a Play Console listing), and a larger set of real logos (most gateways show a generated monogram).
 
-There is a [case study](https://cv-siddharth.vercel.app/project/paymentslab-kmp). The libraries underneath are [kmp-toolkit](https://github.com/darkpandawarrior/kmp-toolkit) and [kmp-build-logic](https://github.com/darkpandawarrior/kmp-build-logic).
+There is a [case study](https://siddharth-pandalai.vercel.app/project/paymentslab-kmp). The libraries underneath are [kmp-toolkit](https://github.com/darkpandawarrior/kmp-toolkit) and [kmp-build-logic](https://github.com/darkpandawarrior/kmp-build-logic).
 
 ## License
 
